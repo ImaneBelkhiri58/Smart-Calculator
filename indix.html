@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Calculator Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-icon">∑</div>
+            <div>
+                <h1>Smart<span>Calc</span></h1>
+                <p>Scientific Calculator Pro</p>
+            </div>
+        </div>
+
+        <button id="themeBtn" class="theme-btn">☾</button>
+    </header>
+
+    <main class="calculator">
+
+        <!-- SELECTEUR DE MODE -->
+        <div class="mode-selector">
+            <button class="mode-btn active" data-mode="scientific">SCI</button>
+            <button class="mode-btn" data-mode="polynomial">POLY</button>
+            <button class="mode-btn" data-mode="matrix">MATRIX</button>
+        </div>
+
+        <!-- ECRAN COMMUN -->
+        <div class="display">
+            <div class="display-top">
+                <span id="modeLabel">SCIENTIFIC MODE</span>
+                <span id="angleLabel">DEG</span>
+            </div>
+
+            <div id="expression">0</div>
+            <div id="result">0</div>
+            <div id="status"></div>
+        </div>
+
+        <!-- ESPACE DE TRAVAIL COMMUN -->
+        <div id="workspace" class="workspace"></div>
+
+        <!-- CLAVIER DYNAMIQUE -->
+        <div id="keypad" class="keypad"></div>
+
+        <!-- HISTORIQUE -->
+        <div class="history">
+            <div class="history-header">
+                <h3>Historique</h3>
+                <button id="clearHistory">Effacer</button>
+            </div>
+            <div id="historyList"></div>
+        </div>
+
+    </main>
+
+    <footer>
+        SMARTCALC PRO <span>•</span> Mathematical Computing
+    </footer>
+
+</div>
+
+<script src="indix.js"></script>
+</body>
+</html>
